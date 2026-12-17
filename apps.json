@@ -1,3 +1,4 @@
 {
-  "auto_refresher": true,
+  "check_interval_minutes": 60,
+  "auto_refresher": true
 }
